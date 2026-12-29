@@ -1,0 +1,17 @@
+[package]
+name = "featherbot"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.103"
+chrono = "0.4.45"
+clap = { version = "4.6.1", features = ["derive"] }
+dotenv = "0.15.0"
+fern = "0.7.1"
+humantime = "2.4.0"
+log = "0.4.33"
+owo-colors = { version = "4.3.0", features = ["supports-colors"] }
+poise = "0.6.2"
+rand = "0.10.2"
+tokio = { version = "1.52.3", features = ["rt-multi-thread"] }
